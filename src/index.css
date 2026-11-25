@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-[#FAFAF7] text-tinta antialiased dark:bg-[#111111] dark:text-neutral-100; }
+.tarjeta { @apply rounded-2xl border border-black/5 bg-white p-5 shadow-sm dark:border-white/10 dark:bg-[#1C1C1C]; }
+.campo { @apply w-full rounded-xl border border-black/15 bg-white px-3.5 py-3 text-base outline-none transition focus:border-tinta dark:border-white/15 dark:bg-[#111111] dark:focus:border-amarillo; }
+.boton { @apply inline-flex items-center justify-center gap-2 rounded-xl bg-amarillo px-5 py-3 font-bold text-tinta transition hover:bg-amarillo-oscuro disabled:cursor-not-allowed disabled:opacity-40; }
+.boton-sec { @apply inline-flex items-center justify-center gap-2 rounded-xl border border-black/15 px-5 py-3 font-semibold transition hover:bg-black/5 dark:border-white/20 dark:hover:bg-white/5; }
+.etiqueta { @apply text-xs font-bold uppercase tracking-widest text-tinta/50 dark:text-amarillo; }
+.titulo { @apply text-2xl font-extrabold tracking-tight sm:text-3xl; }
+.segmento { @apply flex rounded-xl bg-black/5 p-1 text-sm dark:bg-white/10; }
+.segmento > button { @apply flex-1 rounded-lg px-3 py-2 font-semibold transition; }
+.segmento > button[aria-pressed='true'] { @apply bg-white shadow-sm dark:bg-tinta; }
+
+.sin-barra { scrollbar-width: none; }
+.sin-barra::-webkit-scrollbar { display: none; }

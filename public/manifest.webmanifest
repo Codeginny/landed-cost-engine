@@ -1,0 +1,11 @@
+{
+  "name": "Lupa Mayorista",
+  "short_name": "Lupa",
+  "description": "Calculá cuánto te cuesta cada producto puesto en tu negocio y cuánto ganás al revenderlo.",
+  "lang": "es-AR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#6A2C8E",
+  "theme_color": "#6A2C8E",
+  "icons": [{ "src": "/icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
