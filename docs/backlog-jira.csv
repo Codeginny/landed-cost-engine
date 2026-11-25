@@ -1,0 +1,23 @@
+Issue key,Issue Type,Summary,Epic Name,Status,Labels,Description
+LUP-1,Story,Costo final por producto,Épica 1 · Saber cuánto cuesta de verdad,Done,V5E2,"Dado un producto de USD 25 en Argentina, cuando lo veo en el catálogo, entonces muestra el total en pesos con IVA y percepción.
+Dado que cambio de país, cuando vuelvo al catálogo, entonces los precios se recalculan con las reglas y la moneda de ese país.
+El cálculo aclara que es una estimación y muestra la fuente de cada regla."
+LUP-2,Story,Comparar medios de pago,Épica 1 · Saber cuánto cuesta de verdad,Done,V4E1,"Dado un carrito, cuando elijo «Dólares propios», entonces el total no incluye percepción y se muestra cuánto ahorro.
+En países sin percepción, el selector no aparece."
+LUP-3,Story,Reglas por país,Épica 1 · Saber cuánto cuesta de verdad,Done,V5E3,"Dado el país CO y un envío de USD 150, entonces no se cobra IVA ni arancel (umbral USD 200).
+Dado el país CL y un envío de USD 100, entonces se cobra IVA 19% y no arancel.
+Cada regla tiene fuente, fecha y marca de «verificar»."
+LUP-4,Story,Carrito por tienda,Épica 2 · Armar la compra en pocos pasos,Done,V5E2,"Dado productos de Temu y Shein, cuando abro el carrito, entonces veo un paquete por tienda con su propio total.
+Dado más de 3 unidades iguales (AR), entonces aparece un aviso de posible compra comercial."
+LUP-5,Story,Barra de envío gratis,Épica 2 · Armar la compra en pocos pasos,Done,V4E1,"Dado un paquete de Temu por debajo del mínimo, entonces veo «Te faltan $X para el envío gratis».
+Dado que llego al mínimo, entonces la barra se pone verde y dice «¡Llegaste al envío gratis!»."
+LUP-6,Story,Lista guiada para comprar en la tienda,Épica 2 · Armar la compra en pocos pasos,Done,V4E2,"Dado un paquete, cuando toco «Comprar en Temu», entonces se abre una lista con un botón por producto.
+Cada producto abierto queda marcado y la barra muestra «N de M abiertos»."
+LUP-7,Story,Ocasiones (eventos y mudanza),Épica 2 · Armar la compra en pocos pasos,Done,V3E2,"Dado que elijo «15 años», entonces veo ideas de compra, límites de mi país y un botón a los productos."
+LUP-8,Story,API pública de cotización,Épica 3 · Integraciones,Done,V4E3,"Dado `POST /api/cotizar` con país e ítems válidos, entonces responde 200 con el total por tienda.
+Dado un país no soportado o ítems vacíos, entonces responde 400 con la lista de errores."
+LUP-9,Story,Links de afiliado por producto,Épica 3 · Integraciones,In Progress,V3E1,"Dado un producto con link, cuando lo abro desde la lista, entonces se usa ese link; sin link, se abre la tienda."
+LUP-10,Story,Cotizaciones del dólar automáticas,Épica 3 · Integraciones,To Do,V3E3,"Dado que pasa un día, entonces el tipo de cambio se actualiza desde una fuente oficial y queda registrado."
+LUP-11,Story,Eventos del embudo,Épica 4 · Medir y aprender,Done,V5E2,"Cada visita, cálculo, carrito, ida a la tienda y respuesta se registra con un identificador anónimo."
+LUP-12,Story,Panel de métricas,Épica 4 · Medir y aprender,Done,V4E3,"Muestra visitantes, adopción, conversión, retención, satisfacción y lista de espera, con modo demostración."
+LUP-13,Story,Encuesta de satisfacción (CSAT),Épica 4 · Medir y aprender,Done,V3E1,"Dado que veo el total, cuando toco una nota del 1 al 5, entonces se registra y aparece «¡Gracias!»."
