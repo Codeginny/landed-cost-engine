@@ -113,15 +113,15 @@ function Inicio() {
     <>
       <div className="bg-violeta text-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-1.5 text-xs sm:text-sm">
-          <nav className="flex gap-4">
-            <button onClick={() => ir('como-funciona')} className="inline-flex items-center gap-1.5 hover:underline"><CircleHelp className="h-4 w-4" />Cómo funciona</button>
+          <nav className="flex min-w-0 gap-4 whitespace-nowrap">
+            <button onClick={() => ir('como-funciona')} className="hidden items-center gap-1.5 hover:underline sm:inline-flex"><CircleHelp className="h-4 w-4" />Cómo funciona</button>
             <button onClick={() => ir('planes')} className="inline-flex items-center gap-1.5 hover:underline"><PartyPopper className="h-4 w-4" />Eventos y mudanzas</button>
             <button onClick={() => ir('reglas')} className="hidden items-center gap-1.5 hover:underline sm:inline-flex"><FileText className="h-4 w-4" />Reglas</button>
             <button onClick={() => ir('sumate')} className="inline-flex items-center gap-1.5 hover:underline"><MessageCircle className="h-4 w-4" />Contacto</button>
           </nav>
           <div className="flex items-center gap-3">
             <span className="hidden font-semibold text-amarillo lg:inline">Compras en cantidad · Sin mínimo · Gratis</span>
-            <div className="flex rounded-full bg-white/10 p-0.5" role="group" aria-label="País">
+            <div className="flex shrink-0 rounded-full bg-white/10 p-0.5" role="group" aria-label="País">
               {Object.values(paises).map((p) => (
                 <button key={p.codigo} onClick={() => cambiarPais(p.codigo)} aria-pressed={pais === p.codigo} title={p.nombre}
                   className={`rounded-full px-2.5 py-0.5 text-xs font-bold transition ${pais === p.codigo ? 'bg-amarillo text-tinta' : 'text-white/80 hover:text-white'}`}>{p.codigo}</button>

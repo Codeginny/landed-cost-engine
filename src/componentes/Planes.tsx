@@ -52,7 +52,7 @@ export function Planes({ onVer }: { onVer: (categoria: string) => void }) {
           {elegido.ideas.map((i) => <li key={i} className="flex items-center gap-2 text-sm"><span className="h-1.5 w-1.5 rounded-full bg-amarillo-oscuro" />{i}</li>)}
         </ul>
         <LimitesPersonales />
-        <button className="boton" onClick={() => onVer(elegido.categoria)}>Ver productos para {elegido.nombre.replace('¿', '').replace('?', '').toLowerCase()} <ArrowRight className="h-4 w-4" /></button>
+        <button className="boton" onClick={() => onVer(elegido.categoria)}>{elegido.id === 'mudanza' ? 'Ver productos para tu casa nueva' : `Ver productos para ${elegido.nombre.toLowerCase()}`} <ArrowRight className="h-4 w-4" /></button>
       </div>
     </section>
   )
