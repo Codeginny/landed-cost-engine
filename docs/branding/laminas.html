@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--v:#6A2C8E;--vp:#4F1F6C;--vc:#F4ECF8;--a:#FFD100;--ap:#E6B800;--t:#141414;--f:#FAFAF7}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:#ddd}
+.l{width:1400px;height:900px;position:relative;overflow:hidden;padding:90px 110px;display:flex;flex-direction:column;justify-content:center;gap:28px}
+.claro{background:var(--f);color:var(--t)} .violeta{background:var(--v);color:#fff} .amarillo{background:var(--a);color:var(--t)} .tinta{background:var(--t);color:#fff}
+.et{font-size:18px;font-weight:800;letter-spacing:.25em;text-transform:uppercase;opacity:.7}
+h1{font-size:120px;font-weight:800;letter-spacing:-.04em;line-height:.95}
+h2{font-size:64px;font-weight:800;letter-spacing:-.03em;line-height:1.05}
+p{font-size:26px;line-height:1.45;max-width:900px}
+.n{position:absolute;right:110px;bottom:60px;font-size:18px;font-weight:700;opacity:.5}
+.fila{display:flex;gap:28px;align-items:center}
+.circ{position:absolute;border-radius:50%}
+.logo{display:flex;align-items:center;gap:28px}
+.iso{width:var(--s,160px);height:var(--s,160px);border-radius:50%;background:var(--bg,var(--v));display:grid;place-items:center}
+.iso svg{width:56%;height:56%}
+.wm b{display:block;font-size:var(--w,96px);font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--c,var(--v))}
+.wm span{display:block;font-size:calc(var(--w,96px)*.26);font-weight:700;letter-spacing:.32em;color:var(--c,var(--v));opacity:.75;margin-top:6px}
+.caja{border-radius:28px;padding:40px;flex:1}
+.sw{flex:1;height:420px;border-radius:28px;padding:28px;display:flex;flex-direction:column;justify-content:flex-end;font-size:22px;font-weight:700}
+.sw small{display:block;font-weight:400;font-size:18px;opacity:.8}
+.mal{flex:1;background:#fff;border-radius:24px;padding:30px;display:grid;place-items:center;gap:14px;font-size:18px;font-weight:700;color:#B91C1C;text-align:center;height:300px}
+img.cap{border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.chip{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:14px 22px;font-size:20px;font-weight:700;color:var(--t)}
+.chip svg{width:24px;height:24px;color:var(--v)}
+</style></head><body>
+<template id="lupa"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD100" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></template>
+
+<!-- 01 Carátula -->
+<section class="l violeta" id="s01">
+  <div class="circ" style="width:620px;height:620px;right:-160px;top:-180px;background:rgba(255,255,255,.08)"></div>
+  <div class="circ" style="width:420px;height:420px;right:220px;bottom:-240px;background:rgba(255,209,0,.18)"></div>
+  <div class="logo"><div class="iso" style="--bg:#fff;--s:190px"><svg viewBox="0 0 24 24" fill="none" stroke="#6A2C8E" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></div><div class="wm" style="--c:#fff;--w:130px"><b>Lupa</b><span>MAYORISTA</span></div></div>
+  <p style="font-size:34px;color:var(--a);font-weight:700">Identidad de marca · 2026</p>
+</section>
+
+<!-- 02 Brief -->
+<section class="l claro" id="s02">
+  <span class="et">Brief y desafío</span>
+  <h2>Comprar afuera sin sorpresas</h2>
+  <div class="fila" style="align-items:stretch">
+    <div class="caja" style="background:var(--vc)"><p><b>El problema.</b> Quien compra en Temu o Shein no sabe cuánto va a pagar al final ni qué límites tiene la aduana.</p></div>
+    <div class="caja" style="background:#fff"><p><b>El desafío.</b> Una marca que dé confianza para hablar de impuestos y que, a la vez, se sienta tan simple como una tienda.</p></div>
+  </div>
+</section>
+
+<!-- 03 Concepto -->
+<section class="l amarillo" id="s03">
+  <span class="et">Concepto</span>
+  <h1>Mirá de cerca<br>antes de comprar.</h1>
+  <p style="max-width:760px">La lupa es el gesto de revisar el precio antes de pagar. El amarillo es la etiqueta de precio que salta a la vista; el violeta, la confianza que la equilibra.</p>
+  <div class="circ" style="width:280px;height:280px;right:110px;bottom:110px;background:var(--v);display:grid;place-items:center"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD100" stroke-width="2.6" stroke-linecap="round" style="width:55%"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></div>
+</section>
+
+<!-- 04 Logotipo -->
+<section class="l claro" id="s04" style="padding:0;flex-direction:row;gap:0">
+  <div style="flex:1;display:grid;place-items:center;background:#fff"><div class="logo"><div class="iso" style="--s:140px"></div><div class="wm" style="--w:90px"><b>Lupa</b><span>MAYORISTA</span></div></div></div>
+  <div style="flex:1;display:grid;place-items:center;background:var(--v)"><div class="logo"><div class="iso" style="--s:140px;--bg:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="#6A2C8E" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></div><div class="wm" style="--w:90px;--c:#fff"><b>Lupa</b><span>MAYORISTA</span></div></div></div>
+  <span class="et" style="position:absolute;left:110px;top:80px">Logotipo positivo y negativo</span>
+</section>
+
+<!-- 05 Construcción -->
+<section class="l claro" id="s05">
+  <span class="et">Construcción</span>
+  <div class="fila" style="gap:90px">
+    <div style="position:relative;width:420px;height:420px;background-image:linear-gradient(#e7dff0 1px,transparent 1px),linear-gradient(90deg,#e7dff0 1px,transparent 1px);background-size:35px 35px;border:1px solid #e7dff0">
+      <div class="iso" style="--s:420px;opacity:.95"></div>
+      <div class="circ" style="inset:0;border:2px dashed var(--a)"></div>
+    </div>
+    <div><h2>Círculo + lupa</h2><p>El isotipo es un círculo violeta con una lupa amarilla de trazo grueso: se lee aun a 16 px, como ícono de la app o favicon. El mango apunta a las 4 y media, hacia adelante, como quien se acerca a mirar.</p></div>
+  </div>
+</section>
+
+<!-- 06 Área de seguridad -->
+<section class="l claro" id="s06">
+  <span class="et">Área de seguridad y tamaño mínimo</span>
+  <div class="fila" style="gap:80px">
+    <div style="padding:60px;border:2px dashed var(--v);border-radius:20px;background:#fff"><div class="logo"><div class="iso" style="--s:110px"></div><div class="wm" style="--w:72px"><b>Lupa</b><span>MAYORISTA</span></div></div></div>
+    <div><p>Alrededor del logo queda libre la mitad del diámetro del isotipo. Tamaño mínimo: 24 px de isotipo en pantalla y 10 mm en impresión.</p>
+      <div class="fila" style="margin-top:30px"><div class="iso" style="--s:48px"></div><div class="iso" style="--s:32px"></div><div class="iso" style="--s:24px"></div></div></div>
+  </div>
+</section>
+
+<!-- 07 Versiones -->
+<section class="l claro" id="s07">
+  <span class="et">Versiones</span>
+  <div class="fila" style="align-items:stretch">
+    <div class="caja" style="background:#fff;display:grid;place-items:center;height:330px"><div class="logo"><div class="iso" style="--s:90px"></div><div class="wm" style="--w:60px"><b>Lupa</b><span>MAYORISTA</span></div></div></div>
+    <div class="caja" style="background:var(--a);display:grid;place-items:center;height:330px"><div class="iso" style="--s:170px"></div></div>
+    <div class="caja" style="background:var(--t);display:grid;place-items:center;height:330px"><div class="logo"><div class="iso" style="--s:90px;--bg:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></div><div class="wm" style="--w:60px;--c:#fff"><b>Lupa</b><span>MAYORISTA</span></div></div></div>
+  </div>
+  <div class="fila" style="font-size:20px;font-weight:700"><span style="flex:1">Horizontal</span><span style="flex:1">Isotipo (app y redes)</span><span style="flex:1">Monocromo</span></div>
+</section>
+
+<!-- 08 Usos incorrectos -->
+<section class="l claro" id="s08">
+  <span class="et">Usos incorrectos</span>
+  <div class="fila">
+    <div class="mal"><div class="iso" style="--s:110px;transform:scaleX(1.5)"></div>No deformar</div>
+    <div class="mal"><div class="iso" style="--s:110px;--bg:#0EA5E9"></div>No cambiar colores</div>
+    <div class="mal"><div class="iso" style="--s:110px;transform:rotate(-35deg)"></div>No rotar</div>
+    <div class="mal" style="background:var(--ap)"><div class="iso" style="--s:110px;--bg:var(--a)"></div>No usar sobre fondos sin contraste</div>
+  </div>
+</section>
+
+<!-- 09 Paleta -->
+<section class="l claro" id="s09">
+  <span class="et">Paleta</span>
+  <div class="fila">
+    <div class="sw" style="background:var(--v);color:#fff">Violeta<small>#6A2C8E · confianza</small></div>
+    <div class="sw" style="background:var(--vp);color:#fff">Violeta profundo<small>#4F1F6C · hover</small></div>
+    <div class="sw" style="background:var(--a)">Amarillo<small>#FFD100 · precio y acción</small></div>
+    <div class="sw" style="background:var(--t);color:#fff">Tinta<small>#141414 · texto</small></div>
+    <div class="sw" style="background:#fff;border:1px solid #eee">Fondo<small>#FAFAF7 · base clara</small></div>
+  </div>
+</section>
+
+<!-- 10 Tipografía -->
+<section class="l claro" id="s10">
+  <span class="et">Tipografía</span>
+  <h1 style="font-size:150px">Aa</h1>
+  <h2>Plus Jakarta Sans</h2>
+  <div class="fila" style="font-size:30px"><span style="font-weight:400">Regular 400</span><span style="font-weight:600">SemiBold 600</span><span style="font-weight:800">ExtraBold 800</span></div>
+  <p>Geométrica y cálida, con cifras claras: los precios se leen de un vistazo. Una sola familia para titulares, textos y números.</p>
+</section>
+
+<!-- 11 Recursos gráficos -->
+<section class="l violeta" id="s11">
+  <span class="et">Recursos gráficos</span>
+  <h2>Íconos de línea, chips y tildes amarillas</h2>
+  <div class="fila" style="flex-wrap:wrap">
+    <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>Carrito</span>
+    <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h8"/></svg>Calcular</span>
+    <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Envío</span>
+    <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>Sin sorpresas</span>
+  </div>
+  <p style="color:var(--a);font-weight:700">Lucide, trazo 2 y puntas redondeadas. Sin emojis: todo el sistema habla el mismo idioma.</p>
+</section>
+
+<!-- 12 Aplicación web -->
+<section class="l amarillo" id="s12" style="padding:60px 110px;align-items:center">
+  <span class="et">Aplicación · web</span>
+  <img class="cap" src="../img/00-portada.png" style="height:700px">
+</section>
+
+<!-- 13 App en el celular -->
+<section class="l tinta" id="s13" style="flex-direction:row;align-items:center;gap:80px">
+  <img class="cap" src="../img/00-celular.png" style="height:760px">
+  <div><span class="et">Aplicación · celular</span><h2 style="margin-top:20px">Se instala como app</h2><p style="margin-top:20px">Ícono violeta con la lupa amarilla en la pantalla de inicio. Funciona igual en el navegador.</p>
+  <div class="iso" style="--s:130px;border-radius:30px;margin-top:40px"></div></div>
+</section>
+
+<!-- 14 Redes -->
+<section class="l claro" id="s14" style="flex-direction:row;align-items:center;gap:40px">
+  <div style="width:400px;height:500px;border-radius:28px;background:var(--v);color:#fff;padding:36px;display:flex;flex-direction:column;justify-content:space-between">
+    <div class="iso" style="--s:70px;--bg:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="#6A2C8E" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></div>
+    <div style="font-size:44px;font-weight:800;line-height:1.05">¿Cuánto te sale de verdad un cumple de 15 con deco de Temu?</div>
+    <div style="font-size:22px;color:var(--a);font-weight:700">lupamayorista.com.ar</div>
+  </div>
+  <div style="width:400px;height:500px;border-radius:28px;background:var(--a);padding:36px;display:flex;flex-direction:column;justify-content:space-between">
+    <span class="et">Dato</span>
+    <div style="font-size:110px;font-weight:800;color:var(--v);line-height:1">USD 400</div>
+    <div style="font-size:30px;font-weight:700">por envío sin pagar aranceles en Argentina</div>
+  </div>
+  <div><span class="et">Redes</span><h2 style="margin-top:20px;font-size:52px">Una idea por pieza</h2><p style="margin-top:16px;font-size:22px">Preguntas reales en violeta; datos duros en amarillo.</p></div>
+</section>
+
+<!-- 15 Cierre -->
+<section class="l violeta" id="s15" style="align-items:center;text-align:center">
+  <div class="iso" style="--s:200px;--bg:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="#6A2C8E" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></div>
+  <h2>Gracias</h2>
+  <p style="color:var(--a);font-weight:700">Lupa Mayorista · Identidad y diseño: Virginia Ponce</p>
+</section>
+
+<script>
+// Rellena los isotipos vacíos con la lupa amarilla y numera las láminas.
+const lupa = document.getElementById('lupa').innerHTML;
+document.querySelectorAll('.iso').forEach((e) => { if (!e.innerHTML.trim()) e.innerHTML = lupa; });
+document.querySelectorAll('.l').forEach((l, i) => { if (i && i < 14) l.insertAdjacentHTML('beforeend', `<span class="n">${String(i + 1).padStart(2, '0')}</span>`); });
+</script>
+</body></html>
