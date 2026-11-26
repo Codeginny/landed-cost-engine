@@ -137,7 +137,7 @@ function Inicio() {
             <span className="flex h-10 w-10 items-center justify-center rounded-full bg-violeta text-amarillo"><Lupa className="h-5 w-5" strokeWidth={2.75} /></span>
             <span className="hidden leading-none sm:block">
               <span className="block text-xl font-extrabold tracking-tight text-violeta dark:text-white">Lupa</span>
-              <span className="block text-[10px] font-bold uppercase tracking-[0.25em] text-violeta/70 dark:text-amarillo">Mayorista</span>
+              <span className="mt-1.5 block text-[10px] font-bold uppercase tracking-[0.25em] text-violeta/70 dark:text-amarillo">Mayorista</span>
             </span>
           </a>
           <div className="flex min-w-0 flex-1 overflow-hidden rounded-xl bg-black/[0.04] ring-1 ring-black/10 focus-within:ring-violeta dark:bg-white/5 dark:ring-white/15">
