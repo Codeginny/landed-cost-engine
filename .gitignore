@@ -6,3 +6,6 @@ dist
 data/*.jsonl
 *.log
 .claude
+
+# Notas de trabajo personales
+docs/PLAN.md
